@@ -1,4 +1,8 @@
-# My Dictionary
+![Dictionary App — Find the word. Keep the interface moving.](assets/header.svg)
+
+[← Omar’s portfolio](https://github.com/OmarShemis) · [Architecture](docs/architecture.md) · [MIT license](LICENSE)
+
+# Dictionary App
 
 [![Tests](https://github.com/OmarShemis/dictionary-app/actions/workflows/tests.yml/badge.svg)](https://github.com/OmarShemis/dictionary-app/actions/workflows/tests.yml)
 
@@ -45,10 +49,14 @@ After changing dependencies, run `uv lock` to refresh `uv.lock`.
 
 ## Architecture and verification
 
-[Architecture](docs/architecture.md) · [MIT licence](LICENSE). Unit tests and CI are reproducible with the commands above. Live API/model quality requires separate evaluation.
+[Architecture](docs/architecture.md) · [MIT licence](LICENSE). Unit tests and CI are reproducible with the commands above.
 
 ## Preview
 
 ![Application preview](docs/demo.png)
 
-Actual application rendered with illustrative sample data. The dictionary definition is an offline fixture; the invoice uses a fictional customer.
+Application preview with an offline sample definition.
+
+---
+
+Built by [Omar Shemis](https://github.com/OmarShemis) · [Explore more projects](https://github.com/OmarShemis?tab=repositories)
